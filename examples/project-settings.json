@@ -1,0 +1,17 @@
+{
+  "// Location": "PROJECT_ROOT/.claude/settings.json",
+  "// Description": "Project-specific configuration that overrides global settings",
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.local/bin/claude-slack-notify.sh \"$CLAUDE_STOP_REASON\" \"$CLAUDE_TRANSCRIPT\""
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local environment
+.env
+.env.local
+
+# Test files
+test.sh
+
+# Backup files
+*.backup
+*.bak
+
+# Logs
+*.log
